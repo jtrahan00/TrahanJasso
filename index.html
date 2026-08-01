@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Salsa Jasso 956. A family recipe born in the Rio Grande Valley and now made on the Louisiana bayou." />
+  <meta name="theme-color" content="#761f17" />
+  <title>Salsa Jasso 956 | From the Valley to the Bayou</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Salsa Jasso 956 home">
+      <span class="brand-pepper">🌶️</span>
+      <span><strong>Salsa Jasso</strong><small>956</small></span>
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#story">Our Story</a>
+      <a href="#salsa">The Salsa</a>
+      <a href="#suggest">Suggest a Flavor</a>
+      <a class="nav-order" href="https://www.facebook.com/" target="_blank" rel="noopener">Order on Facebook</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Born in the Valley • Now on the Bayou</p>
+        <h1>Family tradition with a little Louisiana swagger.</h1>
+        <p class="hero-text">Salsa Jasso 956 brings a treasured Rio Grande Valley family recipe to Johnson Bayou, Louisiana. Fresh ingredients, bold flavor, and the kind of salsa that makes an empty chip bag feel like a personal tragedy.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://www.facebook.com/" target="_blank" rel="noopener">Message Us to Order</a>
+          <a class="button secondary" href="#suggest">Pitch a New Flavor</a>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Decorative salsa jar illustration">
+        <div class="sun"></div>
+        <div class="jar">
+          <div class="jar-lid"></div>
+          <div class="jar-label">
+            <span>SALSA</span>
+            <strong>Jasso</strong>
+            <b>956</b>
+            <small>From the Valley<br>to the Bayou</small>
+          </div>
+        </div>
+        <span class="pepper pepper-one">🌶️</span>
+        <span class="pepper pepper-two">🌶️</span>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-card valley">
+        <span class="section-number">01</span>
+        <p class="eyebrow">Where it began</p>
+        <h2>Born in the Rio Grande Valley</h2>
+        <p>Our recipe started with family, tradition, and the belief that good salsa should never whisper. It should show up with flavor and stay awhile.</p>
+      </div>
+      <div class="story-card bayou">
+        <span class="section-number">02</span>
+        <p class="eyebrow">Where it lives now</p>
+        <h2>Made in Johnson Bayou</h2>
+        <p>The same family recipe found a new home in southwest Louisiana, where Valley heart meets bayou soul one batch at a time.</p>
+      </div>
+    </section>
+
+    <section class="product-section" id="salsa">
+      <div class="section-heading">
+        <p class="eyebrow">Our original flavor</p>
+        <h2>One salsa today. More heat on the horizon.</h2>
+        <p>We are starting with the recipe that started it all. More flavors and online ordering are coming as Salsa Jasso 956 grows.</p>
+      </div>
+      <div class="feature-grid">
+        <article><span>🍅</span><h3>Fresh flavor</h3><p>Made to taste bright, bold, and homemade.</p></article>
+        <article><span>👨‍👩‍👧‍👦</span><h3>Family recipe</h3><p>A recipe rooted in the Valley and shared from our family to yours.</p></article>
+        <article><span>🌴</span><h3>Bayou made</h3><p>Proudly based in Johnson Bayou, Louisiana.</p></article>
+      </div>
+    </section>
+
+    <section class="suggestion-section" id="suggest">
+      <div class="suggestion-copy">
+        <p class="eyebrow">The Salsa Lab</p>
+        <h2>Got a flavor idea? Spill the peppers. 🌶️</h2>
+        <p>Smoky, sweet, extra hot, loaded with garlic, or something completely wild, we want to hear it. We cannot promise Arnold the alligator will not steal the credit, but we will read every suggestion.</p>
+        <p class="callout">Your idea might become the next official Salsa Jasso 956 flavor.</p>
+      </div>
+
+      <form class="suggestion-form" name="flavor-suggestions" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="flavor-suggestions" />
+        <p class="hidden"><label>Do not fill this out: <input name="bot-field" /></label></p>
+
+        <div class="field-row">
+          <label>Your name <span>(optional)</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Pepper Picasso" />
+          </label>
+          <label>Your email <span>(optional)</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" />
+          </label>
+        </div>
+
+        <label>Flavor name
+          <input type="text" name="flavor-name" required placeholder="Example: Bayou Heat" />
+        </label>
+
+        <label>Tell us about it
+          <textarea name="flavor-description" rows="6" required placeholder="What is in it? What makes it special? The tastier or stranger, the better."></textarea>
+        </label>
+
+        <button class="button primary submit-button" type="submit">Send My Flavor Idea 🌶️</button>
+        <p class="form-note">Your suggestion will be securely submitted through Netlify Forms.</p>
+      </form>
+    </section>
+
+    <section class="photo-section">
+      <div class="photo-placeholder">
+        <span>📸</span>
+        <h2>Family photo space</h2>
+        <p>Replace this box later with your favorite family or salsa-making photo.</p>
+      </div>
+      <div class="photo-copy">
+        <p class="eyebrow">This is just the beginning</p>
+        <h2>From our family recipe to your table.</h2>
+        <p>We have a lot of exciting things in the works, including new flavors, online ordering, and more. Thank you for supporting us and following the journey from the Valley to the bayou.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Salsa Jasso 956</strong>
+      <p>Johnson Bayou, Louisiana</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:salsajasso956@gmail.com">salsajasso956@gmail.com</a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> Salsa Jasso 956. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
